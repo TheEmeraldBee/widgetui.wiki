@@ -1,4 +1,3 @@
-# States
 States are pretty simple, it is how you take any data in and out of your widgets!
 
 ## Creating a state

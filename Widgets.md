@@ -9,7 +9,13 @@ fn widget(frame: &mut WidgetFrame) -> WidgetResult {
 ```
 To something as complex as
 ```rust
-fn widget(frame: &mut WidgetFrame, a: RefMut<A>, b: RefMut<B>, c: RefMut<C>, d: RefMut<D>) -> WidgetResult {
+fn widget(
+   frame: &mut WidgetFrame, 
+   a: RefMut<A>, 
+   b: RefMut<B>, 
+   c: RefMut<C>, 
+   d: RefMut<D>
+) -> WidgetResult {
    ...
 }
 ```

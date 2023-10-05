@@ -1,4 +1,3 @@
-# App
 The app is dead simple, simply make one, run `run()` and your program will work!
 
 Example:

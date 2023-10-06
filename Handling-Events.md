@@ -1,4 +1,3 @@
-# Events
 The events state, will allow you to exit your program and handle input.
 
 ## Handling Input

@@ -15,7 +15,7 @@ App::new(100).sets(SimpleSet)
 
 You can add multiple sets in a single function, just like you can with widgets!
 ```rust
-App::new(100).sets(SetOne, SetTwo)
+App::new(100).sets((SetOne, SetTwo))
 ```
 
 And that's it!

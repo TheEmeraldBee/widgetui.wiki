@@ -10,7 +10,12 @@ fn SimpleSet(app: App) -> App {
 Super simple, and makes it even simpler to add it!
 
 ```rust
-App::new(100).set(SimpleSet)
+App::new(100).sets(SimpleSet)
+```
+
+You can add multiple sets in a single function, just like you can with widgets!
+```rust
+App::new(100).sets(SetOne, SetTwo)
 ```
 
 And that's it!

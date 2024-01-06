@@ -1,5 +1,6 @@
 States are pretty simple, it is how you take any data in and out of your widgets!
-No derive macro is even needed!
+
+**No derive macro is even needed!**
 
 ## Creating a state
 

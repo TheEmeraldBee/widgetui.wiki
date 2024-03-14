@@ -1,11 +1,10 @@
 States are pretty simple, it is how you take any data in and out of your widgets!
 
-**No derive macro is even needed!**
-
 ## Creating a state
 
 An Example of a state is
 ```rust
+#[derive(State)]
 pub struct IntState(i32);
 ```
 This will allow you to then insert the state into your app, and retrieve it from any function!

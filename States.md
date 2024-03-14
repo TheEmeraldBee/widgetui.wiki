@@ -24,7 +24,7 @@ Say you need to get/modify the int in `IntState`
 It's pretty simple! Just make a widget that takes in that state!
 
 ```rust
-fn widget(_frame: &mut WidgetFrame, int_state: RefMut<IntState>) -> WidgetResult {
+fn widget(int_state: ResMut<IntState>) -> WidgetResult {
    int_state.0 += 1;
    Ok(())
 }

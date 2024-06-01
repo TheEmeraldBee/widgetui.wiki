@@ -25,6 +25,6 @@ If you really need an instant exit, your best option would be to throw a super d
 
 ```rust
 fn error_widget() -> WidgetResult {
-   return Err("Program Exited Because of Super Descriptive Error".into())
+   return Err(anyhow!("Program Exited Because of Super Descriptive Error").into())
 }
 ```
